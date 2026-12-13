@@ -52,7 +52,7 @@ See [README.md - Deployment Options](README.md#deployment-options) for deploymen
 
 - **Current Build Runtime**: Java 27 (Temurin) — current CI/CD runtime
 - **Source Compatibility**: Java 21 LTS — source compilation level maintained for stability and broad library compatibility
-- **Build Tool**: Maven 3.10.0
+- **Build Tool**: Maven 3.10.3
 - **CI/CD Runner**: Ubuntu 26.04 — GitHub Actions runner OS
 - **JVM Monitoring**: Regularly evaluate compatibility with new JVM versions.
 - **EOL Trigger**: The project will officially end when updates require Jakarta namespaces for continued compatibility.
@@ -138,18 +138,18 @@ For a conceptual overview of how these components interact, see the [System Mind
 | **Category**                | **Technologies**                                                                                   | **EOL**                     |
 |-----------------------------|----------------------------------------------------------------------------------------------------|-----------------------------|
 | **Core Framework**          | [Spring Framework 5.3.39.hack23java25](https://spring.io/projects/spring-framework) (Hack23 fork)    | Maintained via custom fork  |
-| **Security**                | [Spring Security 5.8.16](https://spring.io/projects/spring-security), [Bouncy Castle 1.86](https://www.bouncycastle.org/), [Passay 2.0.0](https://www.passay.org/) | Aligns with Spring 5.x |
-| **Data Access**             | [Hibernate 5.6.15.Final](https://hibernate.org/), JPA 2.x, [PostgreSQL 18](https://www.postgresql.org/), JDBC 42.7.13 | Hibernate 5.x: Ended; PostgreSQL 18: **Nov 2029** |
+| **Security**                | [Spring Security 5.8.16](https://spring.io/projects/spring-security), [Bouncy Castle 1.87](https://www.bouncycastle.org/), [Passay 2.0.0](https://www.passay.org/) | Aligns with Spring 5.x |
+| **Data Access**             | [Hibernate 5.6.15.Final](https://hibernate.org/), JPA 2.x, [PostgreSQL 18](https://www.postgresql.org/), JDBC 42.7.15 | Hibernate 5.x: Ended; PostgreSQL 18: **Nov 2029** |
 | **Transaction Management**  | [Narayana 5.13.1.Final](https://narayana.io/)                                                       | Active                      |
-| **Data Auditing**           | [Javers 7.11.8](https://javers.org/)                                                               | Active                      |
+| **Data Auditing**           | [Javers 7.13.3](https://javers.org/)                                                               | Active                      |
 | **Business Rules Engine**   | [Drools 10.2.0](https://www.drools.org/)                                                           | Active                      |
-| **Messaging**               | [ActiveMQ Artemis](https://activemq.apache.org/components/artemis/), [Spring JMS](https://spring.io/projects/spring-jms) | Active                      |
+| **Messaging**               | [ActiveMQ Artemis 2.57.0](https://activemq.apache.org/components/artemis/), [Spring JMS](https://spring.io/projects/spring-jms) | Active                      |
 | **Web/UI Layer**            | [Vaadin 8.14.4](https://vaadin.com/docs/latest/guide/vaadin-8/overview), Vaadin Sass Compiler      | Reached EOL; commercial support available |
-| **Web Server**              | [Jetty 12.1.13](https://www.eclipse.org/jetty/) (EE8 — Servlet 4.0, `javax.servlet`)               | Jetty 12 EOL: **2028** |
+| **Web Server**              | [Jetty 12.1.16](https://www.eclipse.org/jetty/) (EE8 — Servlet 4.0, `javax.servlet`)               | Jetty 12 EOL: **2028** |
 | **Monitoring**              | [JavaMelody 1.99.4](https://github.com/javamelody/javamelody), [AWS SDK 1.12.797 for CloudWatch](https://aws.amazon.com/cloudwatch/) | Active                      |
-| **Testing**                 | [JUnit 4.13.2](https://junit.org/junit4/), [Mockito](https://site.mockito.org/), [Spring Test](https://spring.io/projects/spring-framework), [Selenium WebDriver 4.50.0](https://www.selenium.dev/documentation/) | JUnit 4: Legacy but maintained; Mockito Active |
-| **Utilities**               | [Apache Commons](https://commons.apache.org/), [Google Guava 33.7.2-jre](https://github.com/google/guava), [SLF4J 2.0.20](http://www.slf4j.org/), [Logback 1.6.5](http://logback.qos.ch/), [Jackson 2.22.3](https://github.com/FasterXML/jackson) | Active                      |
-| **Build & Dependency Management** | [Maven 3.10.0](https://maven.apache.org/)                                                   | Active                      |
+| **Testing**                 | [JUnit 4.13.2](https://junit.org/junit4/), [Mockito 5.25.0](https://site.mockito.org/), [Spring Test](https://spring.io/projects/spring-framework), [Selenium WebDriver 4.55.0](https://www.selenium.dev/documentation/) | JUnit 4: Legacy but maintained; Mockito Active |
+| **Utilities**               | [Apache Commons](https://commons.apache.org/), [Google Guava 33.8.0-jre](https://github.com/google/guava), [SLF4J 2.0.20](http://www.slf4j.org/), [Logback 1.6.8](http://logback.qos.ch/), [Jackson 2.23.1](https://github.com/FasterXML/jackson) | Active                      |
+| **Build & Dependency Management** | [Maven 3.10.3](https://maven.apache.org/)                                                   | Active                      |
 
 ---
 

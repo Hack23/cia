@@ -9,7 +9,7 @@ This directory contains repository-level GitHub Copilot custom agents for the Ci
 | Agent | Expertise | Primary Use |
 |-------|-----------|-------------|
 | [task-agent](task-agent.md) | Product quality, GitHub issues, Copilot orchestration, ISMS | Issue engineering, quality analysis, Copilot task delegation (base_ref, stacked PRs) |
-| [stack-specialist](stack-specialist.md) | Java 21/26, Spring, Vaadin, Hibernate/JPA, PostgreSQL 18, Maven 3.9.15 | Implementation, refactoring, debugging, SDLC security gates |
+| [stack-specialist](stack-specialist.md) | Java 21/26, Spring, Vaadin, Hibernate/JPA, PostgreSQL 18, Maven 3.10.3 | Implementation, refactoring, debugging, SDLC security gates |
 | [ui-enhancement-specialist](ui-enhancement-specialist.md) | Vaadin, data visualization, WCAG 2.1 AA, secure rendering, privacy-by-design | UI/UX improvements, charts, accessibility, XSS-safe components |
 | [intelligence-operative](intelligence-operative.md) | Political science, OSINT, intelligence analysis, risk frameworks, Swedish politics | Analytical frameworks, data source integration, classified intelligence products |
 | [business-development-specialist](business-development-specialist.md) | Strategic planning, partnerships, revenue models, market expansion | Business strategy, licensing, partner due-diligence |

@@ -58,7 +58,7 @@
       "version": "27",
       "distribution": "open",
       "installMaven": true,
-      "mavenVersion": "3.10.0",
+      "mavenVersion": "3.10.3",
       "installAnt": true
     },
     "ghcr.io/devcontainers/features/node:1": {
