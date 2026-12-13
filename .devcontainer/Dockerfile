@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/java:25-bookworm@sha256:dbe16b1cb6d1c8f7dafca66ca456baafe380f025a00b213eaa0d6418862f2f65
+FROM mcr.microsoft.com/devcontainers/java:25-bookworm@sha256:90e95fba60f98e78f34c3fd61c8e08b3e16a32d96bc8b42d898fab72b0bac275
 
 # Install all packages in a single layer to reduce image size
 RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
