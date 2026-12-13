@@ -38,7 +38,7 @@ For the current feature set that will be maintained under this strategy, see the
 
 ## Jetty 12 EE8 Web Server
 
-- **Current Web Server**: The project uses **Jetty 12.1.13** with **EE8 environment** (Servlet 4.0, `javax.servlet` namespace).
+- **Current Web Server**: The project uses **Jetty 12.1.16** with **EE8 environment** (Servlet 4.0, `javax.servlet` namespace).
 - **EOL for Jetty 12**: Scheduled for **2028** ([endoflife.date](https://endoflife.date/eclipse-jetty)).
 - **Migration Completed**: Jetty 10 → Jetty 12 EE8 migration was completed in early 2026, allowing the project to remain on `javax.servlet` without moving to Jakarta namespaces while benefiting from Jetty 12's actively maintained codebase and security updates.
 
