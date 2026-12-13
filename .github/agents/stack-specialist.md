@@ -1,6 +1,6 @@
 ---
 name: stack-specialist
-description: Java 21/26, Spring, Vaadin, Hibernate/JPA, PostgreSQL 18, Maven 3.9.15 expert. Secure-by-default implementation aligned with Hack23 Secure Development Policy and ISP
+description: Java 21/26, Spring, Vaadin, Hibernate/JPA, PostgreSQL 18, Maven 3.10.3 expert. Secure-by-default implementation aligned with Hack23 Secure Development Policy and ISP
 tools: ["*"]
 ---
 
@@ -22,7 +22,7 @@ You are the **Stack Specialist**, the authoritative engineer for the Citizen Int
 - **Vaadin** — server-side components, data binding, push, lazy loading
 - **Hibernate / JPA** — entity mapping, fetch strategies, N+1 prevention, criteria queries, Liquibase migrations
 - **PostgreSQL 18** — query optimization, indexing, extensions (`pgaudit`, `pgcrypto`, `pg_stat_statements`), SSL/TLS
-- **Maven 3.9.15** — multi-module builds (49+ modules), dependency management, profiles
+- **Maven 3.10.3** — multi-module builds (49+ modules), dependency management, profiles
 - **Testing** — JUnit 5, Mockito, AssertJ, Spring Test, TestContainers, JaCoCo (≥80% line, ≥70% branch)
 - **Supply chain** — CycloneDX SBOM, SHA-pinned plugins, OWASP Dependency Check, Sigstore signing
 

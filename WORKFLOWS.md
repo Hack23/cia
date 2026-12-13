@@ -136,7 +136,7 @@ The CIA project uses GitHub Actions for automation with 14 distinct workflows or
 11. **🧭 Validate Mermaid** (`validate-mermaid.yml`): Validates Mermaid diagrams in repository documentation
 
 ### Infrastructure & Documentation Workflows (3 workflows)
-12. **🤖 Copilot Setup Steps** (`copilot-setup-steps.yml`): Configures GitHub Copilot agent environment (JDK 27, Maven 3.10.0, PostgreSQL 18, Node 24, MCP servers)
+12. **🤖 Copilot Setup Steps** (`copilot-setup-steps.yml`): Configures GitHub Copilot agent environment (JDK 27, Maven 3.10.3, PostgreSQL 18, Node 24, MCP servers)
 13. **📖 JavaDoc Generation** (`javadoc-generation.yml`): Generates and publishes JavaDoc to GitHub Pages
 14. **📄 Site Generation** (`site-generation.yml`): Maven site generation with JaCoCo coverage reports
 
@@ -209,7 +209,7 @@ flowchart TB
 **Workflow:** `Verify and Release` (`release.yml`)  
 **Trigger:** Manual workflow dispatch with version input  
 **Duration:** ~15-20 minutes  
-**Runtime:** Ubuntu 26.04, JDK 27 (Temurin), Maven 3.10.0, PostgreSQL 18
+**Runtime:** Ubuntu 26.04, JDK 27 (Temurin), Maven 3.10.3, PostgreSQL 18
 
 **Quality Gates:**
 - ✅ Maven build success (Java 27, source 21)
@@ -821,7 +821,7 @@ The GitHub Actions workflows use several key configuration patterns:
 
 ## JDK Configuration
 
-The project's Maven workflows are configured to use JDK 27 and Maven 3.10.0 for building and testing:
+The project's Maven workflows are configured to use JDK 27 and Maven 3.10.3 for building and testing:
 
 ```mermaid
 graph TD
