@@ -96,7 +96,7 @@
     <cia.project.versions.commons.lang>2.6</cia.project.versions.commons.lang>
     <cia.project.versions.commons.text>1.15.0</cia.project.versions.commons.text>
     <cia.project.versions.commons.codec>1.23.0</cia.project.versions.commons.codec>
-    <cia.project.versions.bouncycastle>1.86</cia.project.versions.bouncycastle>
+    <cia.project.versions.bouncycastle>1.87</cia.project.versions.bouncycastle>
     <cia.project.versions.slf4j>2.0.20</cia.project.versions.slf4j>
     <cia.project.versions.logback>1.6.8</cia.project.versions.logback>
     <cia.project.versions.ehcache.spring.annotations>1.2.0</cia.project.versions.ehcache.spring.annotations>
@@ -111,7 +111,7 @@
     <cia.project.versions.hibernate.validator>6.2.5.Final</cia.project.versions.hibernate.validator>
     <cia.project.versions.bytebuddy>1.18.17</cia.project.versions.bytebuddy>
     <cia.project.versions.h2>2.5.252</cia.project.versions.h2>
-    <cia.project.versions.postgresql>42.7.14</cia.project.versions.postgresql>
+    <cia.project.versions.postgresql>42.7.15</cia.project.versions.postgresql>
     <cia.project.versions.ehcache>2.10.5</cia.project.versions.ehcache>
     <cia.project.versions.poi>6.0.0</cia.project.versions.poi>
     <cia.project.versions.pdfbox>3.0.8</cia.project.versions.pdfbox>
@@ -662,7 +662,7 @@
       <dependency>
         <groupId>org.scala-lang</groupId>
         <artifactId>scala-library</artifactId>
-        <version>3.10.0</version>
+        <version>3.10.1</version>
       </dependency>
       <dependency>
         <groupId>org.scala-lang</groupId>
