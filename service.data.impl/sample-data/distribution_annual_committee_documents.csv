@@ -23,15 +23,15 @@ year,committee,doc_count
 2000,UD,6
 2000,Utbildningsdepartementet,5
 2000,FI,4
-2000,Kulturdepartementet,3
-2000,Jordbruksdepartementet,3
-2000,N,3
-2000,Miljödepartementet,3
 2000,JU,3
-2000,M t.o.m. -04,2
+2000,Jordbruksdepartementet,3
+2000,Kulturdepartementet,3
+2000,Miljödepartementet,3
+2000,N,3
 2000,S,2
-2000,U t.o.m. -04,1
+2000,M t.o.m. -04,2
 2000,Utbildningsdepartementet),1
+2000,U t.o.m. -04,1
 2001,SoU,495
 2001,UbU,405
 2001,MJU,396
@@ -51,24 +51,24 @@ year,committee,doc_count
 2001,Finansdepartementet,56
 2001,Justitiedepartementet,40
 2001,FI,20
-2001,N,16
 2001,Socialdepartementet,16
+2001,N,16
 2001,JU,11
 2001,Utrikesdepartementet,10
 2001,S,9
 2001,Näringsdepartementet,7
-2001,Miljödepartementet,6
 2001,Utbildningsdepartementet,6
-2001,Försvarsdepartementet,5
+2001,Miljödepartementet,6
+2001,UD,5
 2001,U t.o.m. -04,5
 2001,M t.o.m. -04,5
-2001,UD,5
+2001,Försvarsdepartementet,5
 2001,Fö,2
 2001,JO,2
-2001,Kulturdepartementet,1
+2001,Jordbruksdepartementet,1
 2001,KUU,1
 2001,KUD t.o.m. -04,1
-2001,Jordbruksdepartementet,1
+2001,Kulturdepartementet,1
 2002,UbU,369
 2002,SoU,363
 2002,TU,342
@@ -94,14 +94,14 @@ year,committee,doc_count
 2002,Näringsdepartementet,7
 2002,Finansdepartementet,4
 2002,M t.o.m. -04,4
-2002,Fö,3
-2002,JO,3
 2002,KUD t.o.m. -04,3
+2002,JO,3
+2002,Fö,3
 2002,U t.o.m. -04,2
-2002,Miljödepartementet,1
 2002,Socialdepartementet,1
 2002,Kulturdepartementet,1
 2002,SB,1
+2002,Miljödepartementet,1
 2003,SoU,480
 2003,TU,381
 2003,UbU,323
@@ -193,8 +193,8 @@ year,committee,doc_count
 2005,Utrikesdepartementet,1
 2005,JUU,1
 2005,Justitiedepartementet,1
-2005,SB,1
 2005,Fö,1
+2005,SB,1
 2005,Miljö- och samhällsbyggnadsdepartementet,1
 2006,KU,360
 2006,MJU,357
@@ -221,8 +221,8 @@ year,committee,doc_count
 2006,JU,47
 2006,BOU,47
 2006,KRU,47
-2006,FÖU,27
 2006,S,27
+2006,FÖU,27
 2006,FI,27
 2006,BoU,19
 2006,N,18
@@ -332,8 +332,8 @@ year,committee,doc_count
 2009,A,6
 2009,JO,6
 2009,UFöU,3
-2009,SB,3
 2009,Fö,3
+2009,SB,3
 2010,SoU,440
 2010,TU,357
 2010,UbU,322
@@ -380,8 +380,8 @@ year,committee,doc_count
 2011,KrU,135
 2011,FI,96
 2011,FöU,48
-2011,Ju,25
 2011,N,25
+2011,Ju,25
 2011,UD,17
 2011,S,15
 2011,U,11
@@ -800,30 +800,30 @@ year,committee,doc_count
 2025,Arbetsmarknadsdepartementet,4
 2025,Statsrådsberedningen,3
 2025,UFöU,3
-2026,SfU,69
-2026,JuU,59
-2026,CU,57
-2026,Justitiedepartementet,57
-2026,FiU,51
-2026,Finansdepartementet,45
-2026,SoU,44
-2026,UbU,44
-2026,UU,42
-2026,MJU,40
-2026,NU,40
-2026,KU,28
-2026,FöU,27
-2026,SkU,25
-2026,Socialdepartementet,25
-2026,TU,24
-2026,Landsbygds- och infrastrukturdepartementet,18
-2026,Klimat- och näringslivsdepartementet,16
-2026,AU,15
-2026,Utbildningsdepartementet,14
-2026,Utrikesdepartementet,14
-2026,Försvarsdepartementet,9
-2026,Arbetsmarknadsdepartementet,5
-2026,KrU,3
+2026,SoU,398
+2026,TU,396
+2026,MJU,393
+2026,CU,287
+2026,JuU,277
+2026,NU,270
+2026,UbU,269
+2026,KU,235
+2026,SfU,218
+2026,SkU,207
+2026,UU,173
+2026,FiU,166
+2026,KrU,145
+2026,FöU,114
+2026,AU,114
+2026,Justitiedepartementet,64
+2026,Finansdepartementet,60
+2026,Socialdepartementet,29
+2026,Klimat- och näringslivsdepartementet,20
+2026,Landsbygds- och infrastrukturdepartementet,20
+2026,Utbildningsdepartementet,16
+2026,Utrikesdepartementet,16
+2026,Försvarsdepartementet,13
+2026,Arbetsmarknadsdepartementet,6
 2026,Statsrådsberedningen,3
 2026,Kulturdepartementet,2
-2026,UFöU,1
+2026,UFöU,2

@@ -2,6 +2,6 @@ size_category,table_count
 1_tiny (<100),39
 2_small (100-1K),4
 3_medium (1K-10K),10
-4_large (10K-100K),11
-5_very_large (100K-1M),12
+4_large (10K-100K),10
+5_very_large (100K-1M),13
 6_massive (>1M),5

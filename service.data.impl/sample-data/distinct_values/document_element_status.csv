@@ -1,41 +1,42 @@
 value,count
-"",113426
-Klar,40915
+"",114713
+Klar,41048
 Ank T,25591
-Besvarad,22413
+Besvarad,22553
 korrekturläst,22058
-inträffat,21024
-Inkommen,20781
+inträffat,21199
+Inkommen,20886
 Trycklov,10630
 hämtad,6708
-Webbpublicering,5013
-Hänvisad,4106
-planerat,3384
+Hänvisad,5572
+Webbpublicering,5113
+planerat,4125
+Publicerad,2614
 hämtad_2,2564
-Publicerad,2553
-justerat,1878
-Skickad,1853
+justerat,1920
+Skickad,1867
 titel,1536
 ok,1526
-Återtagen,1160
-Tidigare riksdagsledamot,1112
+Granskad,1368
+Tidigare riksdagsledamot,1232
+Återtagen,1174
 DokTextExtraktor,893
+Tillgänglig ersättare,516
 saknas,474
-Avslutad,456
-Avslag,435
+Avslutad,462
+Utgången,447
+Avslag,439
+Status saknas,421
 Inga uppdrag,405
-Tjänstgörande riksdagsledamot,331
-Tillgänglig ersättare,327
-Utgången,321
-doktextextraktor,321
+doktextextraktor,395
+Pågående,348
+Tjänstgörande riksdagsledamot,318
 ANKT,292
 slutlig,283
-Pågående,282
-Inte besvarad,272
+Inte besvarad,277
 Original,262
+Tidigare ersättare,236
 digitaliserad,225
-Tidigare ersättare,202
-Status saknas,177
 Upphävd,139
 Reviderad kallelse o,128
 Kallelse och föredra,125
@@ -43,58 +44,58 @@ Avslutad 2008,124
 Avslutad 2005,116
 Avslutad 2004,111
 Avslutad 2003,109
+Avvisat,108
 Avslutad 2006,104
-Avvisat,100
 Avslutad 2007,98
 Avslutad 2009,98
 Avslutad 2015,98
 preliminär,95
 Avslutad 2010,90
 Avslutad 2011,87
-Gällande,81
+Gällande,86
 Avslutad 2002,80
 Avslutad 2017,79
 Avslutad 2021,79
 Avslutad 2018,78
 Avslutad 2012,77
+tillfälligt dok_id,71
 Avslutad 2013,70
 Avslutad 2014,70
 Avslutad 2016,68
-tillfälligt dok_id,68
 Avslutad 2022,64
 Avslutad 2020,61
 Avslutad 2001,57
 fel,53
 Avslutad 2019,50
-Bifall,34
-Granskad,34
-Avgången riksdagsledamot,32
+Bifall,36
 felkonverterat,28
 Tidigare europaparlamentariker,25
 Utskick 2,25
-Europaparlamentariker,23
 Distribution.UttagMo,22
+Europaparlamentariker,22
+Avskrivet,20
 Tidigare ledamot i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,20
 Tidigare statsråd,19
-Avskrivet,18
 till Web,18
 Tidigare personlig suppleant i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,17
 Avslutad 2000,16
-Tjänstgörande statsrådsersättare,13
+Tjänstgörande statsrådsersättare,16
 Förfallen,12
+Tjänstgörande ersättare,11
 Delvis bifall,9
+Tjänstledig riksdagsledamot,9
 LagdTillHandlingarna,7
+Tidigare ledamot i Riksbanksfullmäktige,6
 Tidigare riksrevisor i Riksrevisionen,6
+Avgången riksdagsledamot,5
 Utan åtgärd,5
 Tidigare justitieombudsman i Riksdagens ombudsmän,4
 Tidigare ställföreträdande ombudsman i Riksdagens ombudsmän,4
 Avliden  1989-05-08,3
 Delvis avslag,3
 Justitieombudsman i Riksdagens ombudsmän,3
-Ledamot i Riksbanksfullmäktige,3
 Pågår,3
 Tidigare ledamot i Nämnden för lön till riksdagens ombudsmän och riksrevisorn,3
-Tidigare ledamot i Riksbanksfullmäktige,3
 Tidigare riksrevisor med administrativt ansvar i Riksrevisionen,3
 Tidigare utrikesminister,3
 Undanröjande/återför,3
@@ -110,19 +111,23 @@ Avliden  2024-07-02,2
 Ledamot i Nämnden för lön till riksdagens ombudsmän och riksrevisorn,2
 Ledamot i Nämnden för prövning av statsråds och vissa andra befattningshavares övergångsrestriktione,2
 Ledamot i Partibidragsnämnden,2
+Ledamot i Riksbanksfullmäktige,2
 Ledamot i Riksdagens arvodesnämnd,2
 Ledamot i Statsrådsarvodesnämnden,2
 Ledamot i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,2
 Partisekreterare,2
 Reviderad kallelse 2,2
-Suppleant i Riksbanksfullmäktige,2
 Suppleant i Valprövningsnämnden,2
 Tidigare chefsjustitieombudsman i Riksdagens ombudsmän,2
 Tidigare ersättare för ordföranden i Valprövningsnämnden,2
 Tidigare kulturminister,2
 Tidigare ledamot i Riksdagens arvodesnämnd,2
+Tidigare ledamot i Statsrådsarvodesnämnden,2
 Tidigare näringsminister,2
+Tidigare ordförande i Nämnden för lön till riksdagens ombudsmän och riksrevisorn,2
 Tidigare ordförande i Riksdagens ansvarsnämnd,2
+Tidigare ordförande i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,2
+Tjänstledig ersättare,2
 html saknas,2
 63681,1
 63682,1
@@ -423,6 +428,10 @@ Avliden  2026-05-08,1
 Avliden  2026-05-10,1
 Avliden  2026-05-24,1
 Avliden  2026-06-02,1
+Avliden  2026-06-27,1
+Avliden  2026-09-25,1
+Avliden  2026-10-03,1
+Avliden  2026-10-09,1
 Avsltuad 2004,1
 Avslutad 1992,1
 "Avslutad 2008
@@ -430,13 +439,16 @@ Avslutad 1992,1
 Avslutad 2108,1
 Avslutda 2008,1
 Avsutad 2002,1
+Barn- och idrottsminister,1
 Bistånds- och utrikeshandelsminister,1
+Blivande justitieombudsman i Riksdagens ombudsmän,1
+Blivande personlig ersättare i Domarnämnden,1
 Bokstavskommitté,1
 Chefsjustitieombudsman i Riksdagens ombudsmän,1
-Civilminister,1
 EU-minister,1
-Energi- och näringsminister,1
+Energiminister,1
 Ersättare för ordföranden i Nämnden för prövning av statsråds och vissa andra befattningshavares öve,1
+Ersättare för ordföranden i Riksdagens arvodesnämnd,1
 Ersättare för ordföranden i Riksdagens överklagandenämnd,1
 Ersättare för ordföranden i Valprövningsnämnden,1
 Ersättare i Riksdagens ansvarsnämnd,1
@@ -444,17 +456,19 @@ Finansmarknadsminister,1
 Finansminister,1
 Förste vice talman (tjänstgörande riksdagsledamot),1
 Försvarsminister,1
-"Gymnasie-, högskole- och forskningsminister",1
+Högskole- och forskningsminister,1
 Infrastruktur- och bostadsminister,1
+Integrations- och jämställdhetsminister,1
+Jord- och skogsbruksminister,1
 Justitieminister,1
-Jämställdhetsminister,1
-Klimat- och miljöminister,1
-Kulturminister,1
+Kultur- och demokratiminister,1
 Landsbygdsminister,1
 Ledamot i Riksdagens ansvarsnämnd,1
 Ledamot i Valprövningsnämnden,1
 Migrationsminister,1
+Miljö- och klimatminister,1
 Minister för civilt försvar,1
+Näringsminister,1
 Ordförande i Nämnden för lön till riksdagens ombudsmän och riksrevisorn,1
 Ordförande i Nämnden för prövning av statsråds och vissa andra befattningshavares övergångsrestrikti,1
 Ordförande i Riksdagens arvodesnämnd,1
@@ -463,11 +477,12 @@ Ordförande i Statsrådsarvodesnämnden,1
 Ordförande i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,1
 Ordförande i Valprövningsnämnden,1
 Personlig suppleant i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,1
+Preliminär,1
 Riksrevisionsdirektör i Riksrevisionen,1
 Riksrevisor i Riksrevisionen,1
-Sjukvårdsminister,1
+Sjukvårds- och äldreminister,1
+Socialförsäkringsminister,1
 Socialminister,1
-Socialtjänstminister,1
 Statsminister,1
 Ställföreträdande justitieombudsman i Riksdagens ombudsmän,1
 Talman,1
@@ -478,30 +493,22 @@ Tidigare försvarsminister,1
 Tidigare jordbruksminister,1
 Tidigare ledamot i Nämnden för prövning av statsråds och vissa andra befattningshavares övergångsres,1
 Tidigare ledamot i Riksdagens ansvarsnämnd,1
-Tidigare ledamot i Statsrådsarvodesnämnden,1
 Tidigare ledamot i Valprövningsnämnden,1
-Tidigare ordförande i Nämnden för lön till riksdagens ombudsmän och riksrevisorn,1
 Tidigare ordförande i Partibidragsnämnden,1
 Tidigare ordförande i Riksdagens arvodesnämnd,1
 Tidigare ordförande i Riksdagens överklagandenämnd,1
-Tidigare ordförande i Styrelsen för Stiftelsen Riksbankens Jubileumsfond,1
 Tidigare ordförande i Valprövningsnämnden,1
-Tidigare utbildningsminister,1
 Tidigare vice ordförande i Riksdagens ansvarsnämnd,1
-Tjänstgörande ersättare,1
 Tjänstgörande talmansersättare,1
-Tjänstledig riksdagsledamot,1
 Tredje vice talman (tjänstgörande riksdagsledamot),1
-Utbildnings- och integrationsminister,1
+Utbildningsminister,1
 Utgår,1
 Utrikesminister,1
 Utskick 2 samt rätte,1
 Utskick 3,1
-Vice ordförande i Riksdagens ansvarsnämnd,1
 ank T,1
 doktext,1
 inställt,1
 publicerat,1
 temp,1
-Äldre- och socialförsäkringsminister,1
 över,1

@@ -1,55 +1,55 @@
 value,count
-"",135869
-Enskild motion,75775
+"",137527
+Enskild motion,78351
 föredragningslista,15961
-huvudvotering,15618
-Kommittémotion,14927
-Protokoll,13946
-bet,8969
-vo,7994
-Sammanträde,5397
-prop,4562
-sfst,4040
-Partimotion,1962
+huvudvotering,15675
+Kommittémotion,15303
+Protokoll,14185
+bet,9115
+vo,8113
+Sammanträde,5996
+prop,4618
+sfst,4114
+Partimotion,1999
 Flerpartimotion,1440
-COM,1383
-skr,1204
-Särskilt protokoll,1073
-yttr,766
-KU-anmälan,619
-ou,588
-ap,587
-fs,581
+COM,1425
+skr,1216
+Särskilt protokoll,1087
+yttr,780
+KU-anmälan,626
+ap,603
+ou,590
+fs,583
+vi,514
 -,483
-Granskning,444
-ip,437
+Granskning,472
+ip,440
 Departements-PM,378
-Verksamhetsberättelser,356
-utl,325
-vi,317
-ss,314
-se,281
+Verksamhetsberättelser,373
+ss,346
+utl,328
+se,285
 redog,253
 pd,250
-st,211
-zz,205
-ar,165
-Ändring,138
-re,121
-va,117
+zz,244
+st,223
+ar,171
+Ändring,143
+va,135
+re,124
 sf,113
+pk,108
 os,102
 Kommenterad dagordning,93
-pk,92
+ro,80
+bp,79
+al,77
 ud,77
-ro,74
 framst,73
 Grund,67
 ad,63
-bp,63
+bu,63
 sd,63
-al,59
-bu,59
 dv,45
 kompletterande,43
 oh,38
@@ -60,14 +60,14 @@ verksamhetsberättelser,32
 Fulltext,31
 ur,30
 Upplev,27
+rf,24
+up,23
 at,22
-up,21
-rf,18
 in,17
 pa,17
 eu,13
+lista,13
 Omtryck,12
-lista,12
 Fristående motion,11
 Följdmotion,11
 Sammanträdesplan,11
@@ -77,11 +77,12 @@ Utfrågningsprotokoll,10
 protokoll,10
 JOIN,8
 Offentligt,8
+Offentligt sammanträde,8
 debate,8
 ko,8
+arbete,7
 Utbildningsfilm,6
 URD,5
-arbete,4
 hh,4
 ib,4
 tl,4
@@ -90,7 +91,6 @@ bl,3
 CM,2
 EU-frågor,2
 Introduktion för nya ledamöter,2
-Offentligt sammanträde,2
 Register,2
 ha,2
 interpellation,2
@@ -101,6 +101,7 @@ RFS-register,1
 Rättelseblad,1
 Rådsdokument - Ej klassificera,1
 ST,1
+Subsidiaritetsärende,1
 Särskilt Protokoll,1
 bilaga,1
 dt,1

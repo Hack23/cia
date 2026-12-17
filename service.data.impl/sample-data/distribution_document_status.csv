@@ -1,19 +1,20 @@
 status,doc_count,percentage
-Klar,44476,40.47
-Ank T,25409,23.12
-"",20052,18.25
-Trycklov,10618,9.66
-Webbpublicering,4279,3.89
-hämtad_2,2520,2.29
-saknas,471,0.43
-Hänvisad,340,0.31
-Utgången,321,0.29
-ANKT,292,0.27
-Original,262,0.24
+Klar,44601,39.43
+Ank T,25409,22.47
+"",20084,17.76
+Trycklov,10618,9.39
+Webbpublicering,4357,3.85
+hämtad_2,2520,2.23
+Hänvisad,1820,1.61
+Granskad,1321,1.17
+saknas,471,0.42
+Utgången,447,0.40
+ANKT,292,0.26
+Original,262,0.23
 hämtad,235,0.21
 digitaliserad,223,0.20
+planerat,132,0.12
 DokTextExtraktor,132,0.12
-planerat,88,0.08
 Distribution.UttagMo,22,0.02
 fel,15,0.01
 felkonverterat,11,0.01
@@ -21,9 +22,8 @@ LagdTillHandlingarna,7,0.01
 Inkommen,4,0.00
 doktextextraktor,4,0.00
 Pågår,3,0.00
-Granskad,3,0.00
-html saknas,2,0.00
 inträffat,2,0.00
+html saknas,2,0.00
 63717,1,0.00
 63718,1,0.00
 63719,1,0.00

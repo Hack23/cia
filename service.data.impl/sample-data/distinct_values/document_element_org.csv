@@ -1,66 +1,66 @@
 value,count
-"",77696
-SoU,15656
-KU,13198
-TU,13130
-MJU,12896
-UbU,12110
-JuU,11960
-SkU,10129
+"",79864
+SoU,16053
+TU,13515
+KU,13479
+MJU,13274
+UbU,12372
+JuU,12233
+SkU,10348
 M,10115
-NU,9850
-SfU,8618
-kamm,8427
-FiU,8011
-S,8003
-CU,7945
-UU,7498
-AU,7365
-KrU,6978
+NU,10105
+SfU,8796
+kamm,8544
+CU,8193
+FiU,8153
+S,8058
+UU,7677
+AU,7494
+KrU,7138
 s,6289
-FöU,4939
-SD,4750
+FöU,5062
+SD,4819
 L,4550
 m,4383
-EUN,3729
+EUN,3769
 kd,2405
-V,2327
+V,2335
 v,2066
 LU,1745
-C,1554
+C,1560
 c,1531
-Europeiska kommissionen,1383
-Finansdepartementet,1298
-Ju-dep,1271
-Socialdepartementet,1213
+Europeiska kommissionen,1425
+Finansdepartementet,1313
+Ju-dep,1307
+Socialdepartementet,1229
 mp,1183
 BoU,1062
-MP,1009
-Justitiedepartementet,995
+MP,1044
+Justitiedepartementet,1002
 KD,932
 FI,856
-Fi-dep,812
-Utbildningsdepartementet,760
-S-dep,691
-eun,659
-VPN,619
-RR,574
+Fi-dep,824
+Utbildningsdepartementet,770
+S-dep,715
+eun,684
+VPN,635
+RR,597
 N-dep,544
-U-dep,499
-UFöU,497
+U-dep,514
+UFöU,503
 KK,450
 Näringsdepartementet,424
 JU,344
 JUU,303
 N,301
-RDF,289
-Utrikesdepartementet,287
+RDF,295
+Utrikesdepartementet,292
+-,284
 Kulturdepartementet,280
--,279
 UBU,269
 Nä-dep,257
-Fö-dep,245
-Försvarsdepartementet,243
+Försvarsdepartementet,251
+Fö-dep,250
 SOU,237
 Jo-dep,230
 Statsrådsberedningen,230
@@ -68,53 +68,53 @@ SKU,228
 Justitie-dep,225
 Miljödepartementet,225
 Finans-dep,218
+Klimat- och näringslivsdepartementet,217
 M-dep,216
 FIU,215
 SFU,213
-Klimat- och näringslivsdepartementet,203
-Arbetsmarknadsdepartementet,199
-Finansdepartementet S3,197
+Arbetsmarknadsdepartementet,202
+Finansdepartementet S3,198
 UD,194
 RRS,193
 Ku-dep,177
 BOU,160
+A-dep,156
 UD-dep,151
 Närings-dep,149
-A-dep,148
 KRU,148
 Ut-dep,145
 Ju,142
+Landsbygds- och infrastrukturdepartementet,121
 RS,121
-Landsbygds- och infrastrukturdepartementet,117
 Miljö- och energidepartementet,114
+Finansdepartementet S2,109
+LI-dep,106
 Landsbygds- och infrastrukturdepartementet RSL,105
 Utrikes-dep,104
-Finansdepartementet S2,101
+Klimat- och näringslivsdepartementet RSE,102
 Landsbygds- och infrastrukturdepartementet RSIB TM,101
-Klimat- och näringslivsdepartementet RSE,100
+Justitiedepartementet L4,96
 Justitiedepartementet DÅ,94
-Justitiedepartementet L4,93
-LI-dep,91
+KN-dep,92
 JO,90
-ku,89
+ku,90
 KUU,88
 RB,88
 Infrastrukturdepartementet,82
 U,80
-KN-dep,75
-Justitiedepartementet L2,74
-Justitiedepartementet BIRS,72
+Justitiedepartementet L2,78
+Justitiedepartementet BIRS,74
 Miljö-dep,70
 SB,62
-Finansdepartementet S1,56
+Finansdepartementet S1,58
 A,52
 FÖU,52
 Arbetsmarknadsdepartementet AA,51
+Justitiedepartementet L1,49
 Klimat- och näringslivsdepartementet RSN,48
+fiu,48
 Arbetsmarknads-dep,47
 Fö,47
-Justitiedepartementet L1,47
-fiu,47
 Finansdepartementet FMA B,46
 Justitiedepartementet L6,46
 Riksbanken,46
@@ -126,10 +126,10 @@ IJ-dep,43
 Justitiedepartementet L3,39
 Social-dep,39
 Finansdepartementet FMA FPM,38
-Justitiedepartementet L7,36
+Justitiedepartementet L7,37
 Infrastruktur-dep,35
 Utbildnings-dep,35
-Finansdepartementet KO,33
+Finansdepartementet KO,34
 Finansdepartementet FMA V,32
 Näringsdepartementet RSL,31
 M t.o.m. 1 jan-07,30
@@ -142,8 +142,8 @@ ER,27
 Finansdepartementet ESA,26
 Finansdepartementet OU,26
 M t.o.m. -04,26
+Finansdepartementet SKA,25
 RJ,25
-Finansdepartementet SKA,24
 I-dep,24
 Landsbygds- och infrastrukturdepartementet BB,24
 MjU,24
@@ -151,74 +151,74 @@ Finansdepartementet E2,23
 OSSE,23
 JuSoU,22
 Ku,22
-sou,21
+sou,22
+Finansdepartementet DOF,19
 Landsbygds-dep,19
 Miljö- och energi-dep,19
 U t.o.m. 1 jan-07,19
-Finansdepartementet DOF,18
 Finansdepartementet SFÖ,18
 IJ,18
 Integrations- och jämställdhetsdepartementet,17
 Kultur-dep,17
 Näringsdepartementet RS N,17
 UMJU,17
-cu,16
+cu,17
+tu,16
 Finansinspektionen,15
 Justitiedepartementet KRIM,15
 Landsbygds- och infrastruktur-dep,15
 Landsbygds- och infrastrukturdepartementet RSIB TP,15
 Landsbygds- och infrastrukturdepartementet RSIB US,15
 RD,15
-tu,15
 Finansdepartementet K,14
+Försäkringskassan,14
 SB-dep,14
+kru,14
+rd,14
 Finansdepartementet BA ToT,13
-Försäkringskassan,13
 NL,13
 PN,13
 SN,13
 U t.o.m. -04,13
-kru,13
-rd,13
+föu,13
 Arbetsmarknadsdepartementet MRD,12
 CKrU,12
 Försvars-dep,12
 RAN,12
 RAR,12
-föu,12
 ÖN,12
 Justitiedepartementet Å,11
+au,11
+juu,11
+nu,11
+ubu,11
 Arbetsmarknadsdepartementet JÄM,10
 Justitiedepartementet D,10
-au,10
-juu,10
-nu,10
-ubu,10
+sku,10
+uu,10
 Integrations- och jämställdhetsdepartementet DISK,9
 KUD t.o.m. -04,9
+Landsbygds- och infrastrukturdepartementet SPN,9
 Miljö- och samhällsbyggnadsdepartementet,9
 Näringsdepartementet RSN,9
 UFÖU,9
 URF,9
-sku,9
-uu,9
 "Europeiska kommissionen, Höga Representanten",8
-Landsbygds- och infrastrukturdepartementet SPN,8
 NSÖ,8
 Uk-dep,8
 Utbildnings- och kulturdepartementet,8
+mju,8
+sfu,8
 Europol,7
 Finansdepartementet UR,7
 USoU,7
-mju,7
-sfu,7
 Finansdepartementet KL,6
 L-dep,6
 TM,6
+uföu,6
 Finansdepartementet RS,5
 Landsbygds- och infrastrukturdepartementet RSIB,5
 Näringsdepartementet RST,5
-uföu,5
 Europaparlamentet,4
 Infrastrukturdepartementet RSED D,4
 Infrastrukturdepartementet RSED E,4
@@ -228,6 +228,7 @@ Rådet,4
 Statens bostadskreditnämnd,4
 Arbetsmarknadsdepartementet SV,3
 Finansdepartementet FMA,3
+Finansdepartementet IEA PRO,3
 Finansdepartementet S5,3
 Finansdepartementet S7,3
 Justitiedepartementet PO,3
@@ -238,7 +239,6 @@ Rr,3
 Finansdepartementet BA EU,2
 Finansdepartementet BB,2
 Finansdepartementet BF,2
-Finansdepartementet IEA PRO,2
 Finansdepartementet V,2
 "FöU,KrU",2
 Infrastrukturdepartementet RST TM,2

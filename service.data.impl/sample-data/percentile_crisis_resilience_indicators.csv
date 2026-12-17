@@ -1,8 +1,8 @@
 column_name,data_type,distinct_count,min_value,max_value,p1,p10,p25,median,p75,p90,p99
-crisis_period_votes,bigint,195,0,9069,1.68,347,1494,2651,4021,5588.4,7599.26
-crisis_absence_rate,numeric,354,0.00,79.23,0,2.14,9.2825,19.085,27.695,33.445,56.9542
-crisis_party_discipline,numeric,36,46.54,100.00,83.97,99.88,99.95,100,100,100,100
-normal_period_votes,bigint,169,0,1800,0,58.6,257,485,717,1081,1577.12
-normal_absence_rate,numeric,303,0.00,59.70,0,2.353,9.34,14.04,20.8825,26.238,42.0898
-absence_rate_change,numeric,369,-45.16,68.33,-23.3064,-6.468,0,5.34,9.61,14.946,27.7012
-resilience_score,numeric,390,20.0000,100.0000,23.164767,51.21633,62.798775,72.6464,83.6662,89.68907,100
+crisis_period_votes,bigint,126,0,9069,0,0,0,1494,3370,4880,7443.32
+crisis_absence_rate,numeric,252,0.00,70.15,0,3.332,9.775,20.08,27.62,33.556,59.9081999999999
+crisis_party_discipline,numeric,27,83.97,100.00,98.816,99.88,99.95,100,100,100,100
+normal_period_votes,bigint,127,3,1836,7,16,16,293,570,868,1551.92
+normal_absence_rate,numeric,244,0.00,58.64,0,0,1.68,11.26,18.75,25.408,37.242
+absence_rate_change,numeric,251,-31.95,68.33,-19.8546,-6.434,0,5.23,10.515,15.294,28.9014
+resilience_score,numeric,271,20.0000,100.0000,21.839302,52.91608,62.6286,73.8996,84.9712,90.65654,100

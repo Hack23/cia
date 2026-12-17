@@ -61,14 +61,14 @@ year,ministry,assignment_count,unique_members
 2007,Utrikesdepartementet,1,1
 2009,Utbildningsdepartementet,1,1
 2010,Arbetsmarknadsdepartementet,3,3
+2010,Justitiedepartementet,3,1
 2010,Näringsdepartementet,3,3
-2010,Justitiedepartementet,2,1
 2010,Socialdepartementet,2,2
-2010,Integrations- och jämställdhetsdepartementet,1,1
-2010,Kulturdepartementet,1,1
-2010,Finansdepartementet,1,1
-2010,Statsrådsberedningen,1,1
 2010,Jordbruksdepartementet,1,1
+2010,Finansdepartementet,1,1
+2010,Kulturdepartementet,1,1
+2010,Statsrådsberedningen,1,1
+2010,Integrations- och jämställdhetsdepartementet,1,1
 2011,Miljödepartementet,1,1
 2011,Näringsdepartementet,1,1
 2011,Utbildningsdepartementet,1,1
@@ -174,15 +174,25 @@ year,ministry,assignment_count,unique_members
 2024,Statsrådsberedningen,1,1
 2024,Klimat- och näringslivsdepartementet,1,1
 2024,Kulturdepartementet,1,1
-2025,Socialdepartementet,10,5
-2025,Finansdepartementet,6,2
+2025,Socialdepartementet,12,5
+2025,Utbildningsdepartementet,8,2
 2025,Försvarsdepartementet,6,2
-2025,Arbetsmarknadsdepartementet,6,2
+2025,Klimat- och näringslivsdepartementet,6,1
 2025,Landsbygds- och infrastrukturdepartementet,6,2
+2025,Arbetsmarknadsdepartementet,6,2
+2025,Finansdepartementet,6,2
 2025,Utrikesdepartementet,6,2
 2025,Justitiedepartementet,5,2
 2025,Statsrådsberedningen,4,1
-2025,Utbildningsdepartementet,4,2
-2025,Klimat- och näringslivsdepartementet,4,1
 2025,Kulturdepartementet,2,1
-2026,Arbetsmarknadsdepartementet,2,1
+2026,Arbetsmarknadsdepartementet,3,2
+2026,Klimat- och näringslivsdepartementet,3,3
+2026,Landsbygds- och infrastrukturdepartementet,3,3
+2026,Socialdepartementet,3,3
+2026,Utbildningsdepartementet,3,3
+2026,Kulturdepartementet,2,2
+2026,Statsrådsberedningen,2,2
+2026,Finansdepartementet,2,2
+2026,Försvarsdepartementet,2,2
+2026,Justitiedepartementet,2,2
+2026,Utrikesdepartementet,2,2

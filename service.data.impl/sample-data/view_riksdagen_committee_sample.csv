@@ -1,33 +1,33 @@
 embedded_id_detail,embedded_id_org_code,total_assignments,first_assignment_date,last_assignment_date,current_member_size,active,total_days_served,total_leadership_positions,current_leadership_positions,total_substitute_positions,current_substitute_positions,current_regular_members,total_documents,documents_last_year,avg_documents_per_member,total_committee_motions,total_follow_up_motions,activity_level
-Finansutskottet,FiU,1065,1976-10-04,2026-09-28,46,t,869992,37,2,790,29,15,14289,596,13.4,4548,72,Very High
-Lagutskottet,LU,257,1976-10-04,2006-10-02,0,f,252407,12,0,158,0,0,3933,0,9.6,1915,0,Inactive
-Sammansatta utrikes- och socialutskottet,USoU,31,2005-02-15,2005-03-16,0,f,899,2,0,14,0,0,0,0,0,0,0,Inactive
-Sammansatta konstitutions- och utrikesutskottet,KUU,189,2001-03-27,2009-05-06,0,f,41999,12,0,102,0,0,8,0,0,0,0,Inactive
-Civilutskottet,CU,735,2006-10-10,2026-09-28,45,t,566957,21,2,577,28,15,12865,811,14.8,3844,0,Very High
-Riksdagen,MP,2,2015-04-01,2022-12-31,0,f,2830,0,0,0,0,0,0,0,0,0,0,Inactive
-Riksdagen,M,1,2011-07-01,2014-12-31,0,f,1279,0,0,0,0,0,72,0,0,0,0,Inactive
+Civilutskottet,CU,788,2006-10-10,2030-09-23,44,t,571399,23,1,609,27,16,13296,641,14.4,3984,0,Very High
 Riksdagen,V,1,2012-01-01,2015-03-31,0,f,1185,0,0,0,0,0,0,0,0,0,0,Inactive
-Bostadsutskottet,BoU,281,1983-10-04,2006-10-02,0,f,260797,11,0,169,0,0,2875,0,7.6,1339,0,Inactive
-Sammansatta utrikes- och försvarsutskottet,UFöU,1818,1995-10-26,2026-06-04,0,f,107320,118,0,915,0,0,69,3,0,0,0,Low
-Skatteutskottet,SkU,1078,1976-10-04,2026-09-28,45,t,837586,33,2,798,28,15,15492,475,14.1,4373,0,Very High
+Sammansatta konstitutions- och utrikesutskottet,KUU,189,2001-03-27,2009-05-06,0,f,41999,12,0,102,0,0,8,0,0,0,0,Inactive
+Försvarsutskottet,FöU,984,1976-10-04,2030-09-23,44,t,649571,32,2,739,27,15,6327,226,6.9,2678,0,Very High
+EU-nämnden,EUN,1323,1995-01-01,2030-10-01,93,t,996578,37,2,1053,76,15,0,0,0,0,0,Inactive
 EES-utskottet,EU,80,1992-05-26,1993-06-04,0,f,28184,4,0,48,0,0,0,0,0,0,0,Inactive
+Socialutskottet,SoU,1084,1976-10-04,2030-09-23,45,t,867154,31,2,812,28,15,31243,1058,24.7,9296,5,Very High
+Riksdagen,MP,2,2015-04-01,2022-12-31,0,f,2830,0,0,0,0,0,0,0,0,0,0,Inactive
 "Sammansatta utrikes-, miljö- och jordbruksutskottet",UMJU,35,2003-02-18,2003-05-21,0,f,3218,3,0,18,0,0,1,0,0,0,0,Inactive
+Utrikesutskottet,UU,1175,1976-10-04,2030-09-23,48,t,697027,41,2,870,31,15,16707,413,16.4,7779,0,Very High
+Konstitutionsutskottet,KU,1075,1976-10-04,2030-09-23,46,t,635679,36,2,793,29,15,15887,435,13.4,5090,0,Very High
+Sammansatta utrikes- och socialutskottet,USoU,31,2005-02-15,2005-03-16,0,f,899,2,0,14,0,0,0,0,0,0,0,Inactive
 Riksdagen,S,1,2008-01-01,2011-06-30,0,f,1276,0,0,0,0,0,295,0,0,0,0,Inactive
-Sammansatta civil- och kulturutskottet,CKrU,38,2018-03-13,2018-05-24,0,f,2670,2,0,21,0,0,1,0,0,0,0,Inactive
-Försvarsutskottet,FöU,930,1976-10-04,2026-09-28,47,t,645027,30,2,706,30,15,6162,329,7.1,2631,0,Very High
-Kulturutskottet,KrU,988,1976-10-04,2026-09-28,45,t,856713,33,2,744,28,15,12492,340,12.0,5002,0,Very High
-Socialutskottet,SoU,1029,1976-10-04,2026-09-28,45,t,862721,29,2,777,28,15,30327,1234,25.6,9072,5,Very High
-Sammansatta justitie- och socialutskottet,JuSoU,64,2006-02-09,2008-05-07,0,f,5248,5,0,28,0,0,0,0,0,0,0,Inactive
-Näringsutskottet,NU,1050,1976-10-04,2026-09-28,45,t,877157,43,2,771,28,15,19533,772,17.3,6912,5,Very High
-Näringsutskottet,nu,1,1988-11-07,1991-09-29,0,f,1056,0,0,1,0,0,0,0,0,0,0,Inactive
-Miljö- och jordbruksutskottet,MJU,999,1976-10-04,2026-09-28,47,t,857257,38,2,744,30,15,22531,1014,20.2,7241,0,Very High
-EU-nämnden,EUN,1218,1995-01-01,2026-09-28,102,t,987106,35,2,968,85,15,0,0,0,0,0,Inactive
-Utrikesutskottet,UU,1113,1976-10-04,2026-09-28,49,t,692273,39,2,827,32,15,16406,510,16.7,7661,0,Very High
-Utbildningsutskottet,UbU,1060,1979-10-01,2026-09-28,44,t,869204,40,2,775,27,15,23710,843,20.5,7117,0,Very High
-Konstitutionsutskottet,KU,1026,1976-10-04,2026-09-28,45,t,631226,34,2,763,28,15,15524,614,13.7,5022,0,Very High
-Arbetsmarknadsutskottet,AU,1037,1976-10-04,2026-09-28,44,t,869093,39,2,771,27,15,15057,437,14.6,4284,1,Very High
-Justitieutskottet,JuU,1023,1982-10-04,2026-09-28,44,t,841299,39,2,760,27,15,20551,872,18.1,7913,0,Very High
-Socialförsäkringsutskottet,SfU,1017,1976-10-04,2026-09-28,44,t,846464,31,2,772,27,15,17069,729,15.9,7165,8,Very High
-Trafikutskottet,TU,1007,1976-10-04,2026-09-28,44,t,853428,29,2,767,27,15,22303,1003,18.9,4189,0,Very High
+Näringsutskottet,NU,1112,1976-10-04,2030-09-23,48,t,881666,45,1,813,31,16,20082,722,16.7,7082,5,Very High
+Socialförsäkringsutskottet,SfU,1067,1976-10-04,2030-09-23,42,t,850799,33,2,803,26,14,17444,653,15.4,7299,8,Very High
 Socialutskottet,sou,1,1989-01-13,1989-01-13,0,f,0,0,0,0,0,0,0,0,0,0,0,Inactive
+Justitieutskottet,JuU,1071,1982-10-04,2030-09-23,43,t,845660,41,2,788,26,15,20983,689,17.7,8040,0,Very High
+Finansutskottet,FiU,1122,1976-10-04,2030-09-23,47,t,874609,39,2,827,31,14,14617,550,12.9,4623,72,Very High
+Kulturutskottet,KrU,1042,1976-10-04,2030-09-23,45,t,861164,35,2,779,28,15,12838,354,11.7,5169,0,Very High
+Näringsutskottet,nu,1,1988-11-07,1991-09-29,0,f,1056,0,0,1,0,0,0,0,0,0,0,Inactive
+Miljö- och jordbruksutskottet,MJU,1055,1976-10-04,2030-09-23,46,t,861765,40,2,779,29,15,23247,875,19.6,7411,0,Very High
+Lagutskottet,LU,257,1976-10-04,2006-10-02,0,f,252407,12,0,158,0,0,3933,0,9.6,1915,0,Inactive
+Sammansatta utrikes- och försvarsutskottet,UFöU,1852,1995-10-26,2026-12-03,0,f,108102,120,0,932,0,0,70,2,0,0,0,Low
+Trafikutskottet,TU,1057,1976-10-04,2030-09-23,45,t,857927,31,2,798,28,15,23078,843,18.2,4302,0,Very High
+Utbildningsutskottet,UbU,1108,1979-10-01,2030-09-23,42,t,873455,42,2,803,25,15,24165,640,19.8,7271,0,Very High
+Arbetsmarknadsutskottet,AU,1094,1976-10-04,2030-09-23,45,t,873520,41,2,806,28,15,15320,319,14.1,4346,1,Very High
+Sammansatta civil- och kulturutskottet,CKrU,38,2018-03-13,2018-05-24,0,f,2670,2,0,21,0,0,1,0,0,0,0,Inactive
+Riksdagen,M,1,2011-07-01,2014-12-31,0,f,1279,0,0,0,0,0,72,0,0,0,0,Inactive
+Bostadsutskottet,BoU,281,1983-10-04,2006-10-02,0,f,260797,11,0,169,0,0,2875,0,7.6,1339,0,Inactive
+Sammansatta justitie- och socialutskottet,JuSoU,64,2006-02-09,2008-05-07,0,f,5248,5,0,28,0,0,0,0,0,0,0,Inactive
+Skatteutskottet,SkU,1131,1976-10-04,2030-09-23,43,t,841958,35,2,831,26,15,15812,385,13.7,4439,0,Very High
 Skatteutskottet,sku,2,1988-10-11,1991-09-29,0,f,1083,0,0,1,0,0,0,0,0,0,0,Inactive

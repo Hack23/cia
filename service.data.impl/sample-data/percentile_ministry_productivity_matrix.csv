@@ -1,11 +1,11 @@
 column_name,data_type,distinct_count,min_value,max_value,p1,p10,p25,median,p75,p90,p99
-year,numeric,4,2023,2026,2023,2023,2024,2025,2025.5,2026,2026
-documents_produced,bigint,23,1,65,1,2.2,4,9,18.5,44.4,61.64
-propositions,bigint,23,1,65,1,2.2,4,9,18.5,44.4,61.64
+year,numeric,4,2023,2026,2023,2023,2024,2025,2026,2026,2026
+documents_produced,bigint,24,1,65,1,1,4,10,20,46.8,64.62
+propositions,bigint,24,1,65,1,1,4,10,20,46.8,64.62
 government_bills,bigint,1,0,0,0,0,0,0,0,0,0
-unique_contributors,bigint,8,2,9,2,3,4,6,7,7.8,9
-median_documents,double precision,4,3.5,14,3.5,3.5,9,10,12,14,14
-avg_documents,numeric,4,6.5000000000000000,19.6363636363636364,6.5,6.5,16.6363636363636,18.9090909090909,19.2727272727273,19.6363636363636,19.6363636363636
-p25_documents,double precision,4,2,7,2,2,6,6.5,6.75,7,7
-p75_documents,double precision,4,8,24.5,8,8,17.5,21.5,23,24.5,24.5
-pct_vs_average,numeric,35,-89.42,284.62,-87.446,-83.23,-69.59,-38.46,23.08,149.564,262.108
+unique_contributors,bigint,8,2,9,2,2,3.5,6,7,8,9
+median_documents,double precision,4,1,16,1,1,9,10,16,16,16
+avg_documents,numeric,4,1.3333333333333333,22.6363636363636364,1.33333333333333,1.33333333333333,16.6363636363636,19.6363636363636,22.6363636363636,22.6363636363636,22.6363636363636
+p25_documents,double precision,4,1,9.5,1,1,6,6.5,9.5,9.5,9.5
+p75_documents,double precision,3,1,24.5,1,1,17.5,24.5,24.5,24.5,24.5
+pct_vs_average,numeric,29,-91.16,231.02,-89.4842,-76.694,-58.59,-25,13.125,154.98,228.5766
