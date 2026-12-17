@@ -77,9 +77,7 @@
         
         This view was created in v1.61 (2026-01-19) but dropped by misplaced DROP statement (2026-01-22).
     </comment>
-
-    <sql>DROP VIEW IF EXISTS view_riksdagen_party_coalition_evolution;</sql>
-	
+    
     <createView viewName="view_riksdagen_party_coalition_evolution" replaceIfExists="true">
         <![CDATA[
 WITH election_cycle_periods AS (
@@ -278,9 +276,7 @@ ORDER BY ws.party_1, ws.party_2, ws.election_cycle_id, ws.cycle_year, ws.semeste
         
         This view was created in v1.61 (2026-01-19) but dropped by misplaced DROP statement (2026-01-22).
     </comment>
-
-	<sql>DROP VIEW IF EXISTS view_riksdagen_party_electoral_trends;</sql>
-	
+    
     <createView viewName="view_riksdagen_party_electoral_trends" replaceIfExists="true">
         <![CDATA[
 WITH election_cycle_periods AS (
