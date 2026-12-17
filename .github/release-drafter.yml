@@ -1,59 +1,88 @@
 name-template: 'Release ${{ github.event.inputs.release }}'
 tag-template: '${{ github.event.inputs.release }}'
 categories:
+  - type: 'pre-exclude'
+    when:
+      label: 'skip-changelog'
+
   - title: '🚀 New Features'
-    labels:
-      - 'feature'
-      - 'enhancement'
+    when:
+      labels:
+        - 'feature'
+        - 'enhancement'
 
   - title: '📊 Political Analysis'
-    labels:
-      - 'political-analysis'
-      - 'party-data'
-      - 'committee'
-      - 'government'
+    when:
+      labels:
+        - 'political-analysis'
+        - 'party-data'
+        - 'committee'
+        - 'government'
 
   - title: '📈 Analytics & Data'
-    labels:
-      - 'analytics'
-      - 'visualization'
-      - 'database'
+    when:
+      labels:
+        - 'analytics'
+        - 'visualization'
+        - 'database'
 
   - title: '🎨 UI/UX Improvements'
-    labels:
-      - 'ui'
+    when:
+      label: 'ui'
 
   - title: '🏗️ Infrastructure & Performance'
-    labels:
-      - 'infrastructure'
-      - 'performance'
-      - 'build'
+    when:
+      labels:
+        - 'infrastructure'
+        - 'performance'
+        - 'build'
 
   - title: '🔄 Code Quality & Refactoring'
-    labels:
-      - 'refactor'
-      - 'testing'
+    when:
+      labels:
+        - 'refactor'
+        - 'testing'
 
   - title: '🔒 Security & Compliance'
-    labels:
-      - 'security'
+    when:
+      label: 'security'
 
   - title: '📝 Documentation'
-    labels:
-      - 'documentation'
+    when:
+      label: 'documentation'
 
   - title: '📦 Dependencies'
-    labels:
-      - 'dependencies'
+    when:
+      label: 'dependencies'
 
   - title: '🐛 Bug Fixes'
-    labels:
-      - 'bug'
+    when:
+      label: 'bug'
 
-change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
+  - type: 'version-resolver'
+    semver-increment: 'major'
+    when:
+      labels:
+        - 'major'
+        - 'breaking'
 
-exclude-labels:
-  - 'skip-changelog'
+  - type: 'version-resolver'
+    semver-increment: 'minor'
+    when:
+      labels:
+        - 'feature'
+        - 'enhancement'
+        - 'political-analysis'
+
+  - type: 'version-resolver'
+    semver-increment: 'patch'
+    when:
+      labels:
+        - 'bug'
+        - 'security'
+        - 'dependencies'
+
+change-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
 
 template: |
   # Highlights
@@ -127,23 +156,6 @@ template: |
   Thanks to $CONTRIBUTORS for their contributions to this release!
 
   **Full Changelog**: https://github.com/Hack23/cia/compare/$PREVIOUS_TAG...$RESOLVED_VERSION
-
-version-resolver:
-  major:
-    labels:
-      - 'major'
-      - 'breaking'
-  minor:
-    labels:
-      - 'feature'
-      - 'enhancement'
-      - 'political-analysis'
-  patch:
-    labels:
-      - 'bug'
-      - 'security'
-      - 'dependencies'
-  default: patch
 
 autolabeler:
   - label: 'feature'
