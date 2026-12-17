@@ -52,7 +52,7 @@ import com.hack23.cia.service.external.esv.api.GovernmentBodyAnnualSummary;
 final class EsvGovernmentBodyOperationOutcomeReaderImpl implements EsvGovernmentBodyOperationOutcomeReader {
 
     /** The Constant ESV_BASE_URL. */
-    private static final String ESV_BASE_URL = "https://www.esv.se/OpenDataManadsUtfallPage/GetFile";
+    private static final String ESV_BASE_URL = "https://www.statskontoret.se/OpenDataManadsUtfallPage/GetFile";
     
     /** The Constant CSV_DELIMITER. */
     private static final String CSV_DELIMITER = ";";
