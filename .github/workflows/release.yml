@@ -317,6 +317,42 @@ jobs:
         prerelease: false
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      continue-on-error: true
+
+    - name: Generate GitHub release notes fallback
+      id: fallback-release-notes
+      if: steps.release-notes.outcome == 'failure'
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        RELEASE_TAG: ${{ github.event.inputs.release }}
+        TARGET_COMMITISH: ${{ github.ref_name }}
+      run: |
+        set -euo pipefail
+
+        previous_tag="$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" \
+          --jq '[.[] | select(.draft == false and .prerelease == false)][0].tag_name // empty')"
+        if [ -z "$previous_tag" ]; then
+          echo "::error::Cannot generate release notes because no published release tag was found."
+          exit 1
+        fi
+
+        echo "::warning::Release Drafter failed; using GitHub-generated release notes from ${previous_tag}."
+        notes="$(gh api --method POST "repos/${GITHUB_REPOSITORY}/releases/generate-notes" \
+          -f "tag_name=${RELEASE_TAG}" \
+          -f "target_commitish=${TARGET_COMMITISH}" \
+          -f "previous_tag_name=${previous_tag}" \
+          --jq '.body // ""')"
+        if [ -z "$notes" ]; then
+          echo "::error::GitHub returned empty release notes."
+          exit 1
+        fi
+
+        delimiter="$(openssl rand -hex 16)"
+        {
+          echo "body<<${delimiter}"
+          printf '%s\n' "$notes"
+          echo "$delimiter"
+        } >> "$GITHUB_OUTPUT"
 
     - name: Create a GitHub release
       uses: ncipollo/release-action@339a81892b84b4eeb0f6e744e4574d79d0d9b8dd # v1.21.0
@@ -325,7 +361,7 @@ jobs:
         generateReleaseNotes: false
         immutableCreate: true
         name: Release ${{ github.event.inputs.release }}
-        body: ${{ steps.release-notes.outputs.body }}
+        body: ${{ steps.release-notes.outcome == 'failure' && steps.fallback-release-notes.outputs.body || steps.release-notes.outputs.body }}
         artifacts: |
           cia-dist-deb/target/cia-dist-deb-${{ github.event.inputs.release }}.all.deb
           cia-dist-deb/target/cia-dist-deb-${{ github.event.inputs.release }}.all.deb.intoto.jsonl

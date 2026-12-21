@@ -1,5 +1,6 @@
-name-template: 'Release ${{ github.event.inputs.release }}'
-tag-template: '${{ github.event.inputs.release }}'
+name-template: 'Release $RESOLVED_VERSION'
+tag-template: '$RESOLVED_VERSION'
+history-limit: 5
 categories:
   - type: 'pre-exclude'
     when:
@@ -155,7 +156,7 @@ template: |
   ## 🙏 Contributors
   Thanks to $CONTRIBUTORS for their contributions to this release!
 
-  **Full Changelog**: https://github.com/Hack23/cia/compare/$PREVIOUS_TAG...$RESOLVED_VERSION
+  **Full Changelog**: https://github.com/Hack23/cia/compare/$PREVIOUS_TAG...$RESOLVED_TAG
 
 autolabeler:
   - label: 'feature'
