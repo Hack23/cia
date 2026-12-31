@@ -530,16 +530,25 @@
                             ]
                         },
  				        {
-				            "Sid": "ArtifactBucketDeliveryDenyHttp",
+				            "Sid": "DenyInsecureTransport",
 				            "Effect": "Deny",
 				            "Principal": "*",
-				            "Action": [ "s3:GetObject" ],
-				            "Resource": {
-                                "Fn::Sub": "${ArtifactBucket.Arn}/*"
-                            },
+				            "Action": [ "s3:*" ],
+				            "Resource": [
+                                {
+                                    "Fn::GetAtt": [
+                                        "ArtifactBucket",
+                                        "Arn"
+                                    ]
+                                },
+                                {
+                                    "Fn::Sub": "${ArtifactBucket.Arn}/*"
+                                }
+                            ],
 				            "Condition": {
 				                "Bool": {
-				                    "aws:SecureTransport": "false"
+				                    "aws:SecureTransport": "false",
+                                    "aws:PrincipalIsAWSService": "false"
 				                }
 				            }
 				        },
@@ -2470,7 +2479,7 @@
             "Type": "AWS::RDS::DBParameterGroup",
             "Properties": {
                 "Description": "Database Parameter Group + pg_stat_statements",
-                "Family": "postgres18",
+                "Family": "postgres19",
                 "Parameters": {
                     "max_prepared_transactions": "400",
                     "max_parallel_workers_per_gather": "4",
@@ -2626,7 +2635,7 @@
                     "Ref": "DBClass"
                 },
                 "Engine": "postgres",
-                "EngineVersion": "18.3",
+                "EngineVersion": "19.0",
                 "MultiAZ": "true",
                 "PubliclyAccessible": "false",
                 "BackupRetentionPeriod": "7",
@@ -2794,25 +2803,25 @@
                             ]
                         },
                         {
-				            "Sid": "ELBAccessLogsDenyHttp",
+				            "Sid": "DenyInsecureTransport",
 				            "Effect": "Deny",
 				            "Principal": "*",
-				            "Action": [ "s3:GetObject" ],
-				            "Resource": {
-                                "Fn::Join": [
-                                    "",
-                                    [
-                                        "arn:aws:s3:::",
-                                        {
-                                            "Ref": "LogsBucket"
-                                        },
-                                        "/*"
+				            "Action": [ "s3:*" ],
+				            "Resource": [
+                                {
+                                    "Fn::GetAtt": [
+                                        "LogsBucket",
+                                        "Arn"
                                     ]
-                                ]
-                            },
+                                },
+                                {
+                                    "Fn::Sub": "${LogsBucket.Arn}/*"
+                                }
+                            ],
 				            "Condition": {
 				                "Bool": {
-				                    "aws:SecureTransport": "false"
+				                    "aws:SecureTransport": "false",
+                                    "aws:PrincipalIsAWSService": "false"
 				                }
 				            }
 				        }
