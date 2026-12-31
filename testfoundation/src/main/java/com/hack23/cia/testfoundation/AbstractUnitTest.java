@@ -19,11 +19,11 @@
 
 package com.hack23.cia.testfoundation;
 
-import static com.openpojo.validation.utils.ToStringHelper.safeToString;
-
 import java.lang.reflect.InvocationTargetException;
 import java.util.List;
 
+import com.openpojo.business.identity.IdentityFactory;
+import com.openpojo.business.identity.IdentityHandler;
 import com.openpojo.log.LoggerFactory;
 import com.openpojo.random.RandomFactory;
 import com.openpojo.reflection.PojoClass;
@@ -43,7 +43,6 @@ import com.openpojo.validation.rule.impl.SetterMustExistRule;
 import com.openpojo.validation.test.Tester;
 import com.openpojo.validation.test.impl.GetterTester;
 import com.openpojo.validation.test.impl.SetterTester;
-import com.openpojo.validation.utils.SameInstanceIdentityHandlerStub;
 import com.openpojo.validation.utils.ValidationHelper;
 
 /**
@@ -183,20 +182,66 @@ public abstract class AbstractUnitTest extends AbstractTest {
 
 							final Object value = RandomFactory.getRandomValue(fieldEntry);
 
-							SameInstanceIdentityHandlerStub.registerIdentityHandlerStubForValue(value);
-							LoggerFactory.getLogger(this.getClass()).debug("Testing Field [{0}] with value [{1}]",
-									fieldEntry, safeToString(value));
+							try (SameInstanceIdentityHandler identityHandler = new SameInstanceIdentityHandler(value)) {
+								IdentityFactory.registerIdentityHandler(identityHandler);
+								LoggerFactory.getLogger(this.getClass()).debug("Testing Field [{0}] with value [{1}]",
+										fieldEntry, safeToString(value));
 
-							pojoMethod.invoke(classInstance, value);
+								pojoMethod.invoke(classInstance, value);
 
-							Affirm.affirmEquals("With test failed, non equal value for field=[" + fieldEntry + "]",
-									value, fieldEntry.get(classInstance));
-
-							SameInstanceIdentityHandlerStub.unregisterIdentityHandlerStubForValue(value);
+								Affirm.affirmEquals("With test failed, non equal value for field=[" + fieldEntry + "]",
+										value, fieldEntry.get(classInstance));
+							}
 						}
 					}
 				}
 			}
+		}
+	}
+
+	private static class SameInstanceIdentityHandler implements IdentityHandler, AutoCloseable {
+
+		private final Object instance;
+
+		SameInstanceIdentityHandler(final Object instance) {
+			this.instance = instance;
+		}
+
+		@Override
+		public int generateHashCode(final Object object) {
+			return System.identityHashCode(object);
+		}
+
+		@Override
+		public boolean areEqual(final Object first, final Object second) {
+			return first == second;
+		}
+
+		@Override
+		public String toString(final Object object) {
+			throw new UnsupportedOperationException();
+		}
+
+		@Override
+		public void validate(final Object object) {
+		}
+
+		@Override
+		public boolean handlerFor(final Object object) {
+			return instance == object;
+		}
+
+		@Override
+		public void close() {
+			IdentityFactory.unregisterIdentityHandler(this);
+		}
+	}
+
+	private static String safeToString(final Object object) {
+		try {
+			return String.valueOf(object);
+		} catch (final Exception e) {
+			return "Error invoking toString: '" + e + "'";
 		}
 	}
 
