@@ -159,7 +159,6 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>${cia.project.versions.jackson}</version>
     </dependency>
     <!-- Testing -->
     <dependency>

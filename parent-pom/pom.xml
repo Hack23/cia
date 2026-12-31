@@ -92,10 +92,16 @@
     <cia.project.versions.asm>9.11.1</cia.project.versions.asm>
     <cia.project.versions.cglib>3.3.0</cia.project.versions.cglib>
     <cia.project.versions.commons.collections>3.2.2</cia.project.versions.commons.collections>
+    <cia.project.versions.commons.collections4>4.6.0</cia.project.versions.commons.collections4>
     <cia.project.versions.commonslang3>3.22.0</cia.project.versions.commonslang3>
     <cia.project.versions.commons.lang>2.6</cia.project.versions.commons.lang>
     <cia.project.versions.commons.text>1.15.0</cia.project.versions.commons.text>
     <cia.project.versions.commons.codec>1.23.0</cia.project.versions.commons.codec>
+    <cia.project.versions.commons.csv>1.14.1</cia.project.versions.commons.csv>
+    <cia.project.versions.commons.dbcp2>2.14.0</cia.project.versions.commons.dbcp2>
+    <cia.project.versions.commons.pool2>2.13.1</cia.project.versions.commons.pool2>
+    <cia.project.versions.commons.configuration2>2.15.1</cia.project.versions.commons.configuration2>
+    <cia.project.versions.parsson>1.1.9</cia.project.versions.parsson>
     <cia.project.versions.bouncycastle>1.87</cia.project.versions.bouncycastle>
     <cia.project.versions.slf4j>2.0.20</cia.project.versions.slf4j>
     <cia.project.versions.logback>1.6.10</cia.project.versions.logback>
@@ -142,11 +148,15 @@
     <cia.project.versions.activation>1.1.1</cia.project.versions.activation>
     <cia.project.versions.maven>3.8.4</cia.project.versions.maven>
     <cia.project.versions.httpclient>4.5.14</cia.project.versions.httpclient>
+    <cia.project.versions.httpcore>4.4.16</cia.project.versions.httpcore>
+    <cia.project.versions.httpclient5>5.7</cia.project.versions.httpclient5>
+    <cia.project.versions.httpcore5>5.5.1</cia.project.versions.httpcore5>
     <cia.project.versions.guava>33.8.0-jre</cia.project.versions.guava>
     <cia.project.versions.jackson>2.23.1</cia.project.versions.jackson>
     <cia.project.versions.netty>4.2.22.Final</cia.project.versions.netty>
     <cia.project.versions.xerces>2.12.2</cia.project.versions.xerces>
     <cia.project.versions.commons.compress>1.28.0</cia.project.versions.commons.compress>
+    <cia.project.versions.xmlsec>3.0.6</cia.project.versions.xmlsec>
     <cia.project.versions.xmlapis>1.4.01</cia.project.versions.xmlapis>
     <cia.project.versions.jetty>12.1.16</cia.project.versions.jetty>
     <cia.project.versions.servlet.api>4.0.1</cia.project.versions.servlet.api>
@@ -174,6 +184,23 @@
   </properties>
   <dependencyManagement>
     <dependencies>
+      <dependency>
+        <groupId>com.fasterxml.jackson</groupId>
+        <artifactId>jackson-bom</artifactId>
+        <version>${cia.project.versions.jackson}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+      <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>${cia.project.versions.guava}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.parsson</groupId>
+        <artifactId>parsson</artifactId>
+        <version>${cia.project.versions.parsson}</version>
+      </dependency>
       <dependency>
         <groupId>org.hibernate</groupId>
         <artifactId>hibernate-jpamodelgen</artifactId>
@@ -248,6 +275,86 @@
         <groupId>org.apache.httpcomponents</groupId>
         <artifactId>httpclient</artifactId>
         <version>${cia.project.versions.httpclient}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents</groupId>
+        <artifactId>httpcore</artifactId>
+        <version>${cia.project.versions.httpcore}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents</groupId>
+        <artifactId>httpmime</artifactId>
+        <version>${cia.project.versions.httpclient}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.client5</groupId>
+        <artifactId>httpclient5</artifactId>
+        <version>${cia.project.versions.httpclient5}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5</artifactId>
+        <version>${cia.project.versions.httpcore5}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-collections4</artifactId>
+        <version>${cia.project.versions.commons.collections4}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-text</artifactId>
+        <version>${cia.project.versions.commons.text}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-compress</artifactId>
+        <version>${cia.project.versions.commons.compress}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-csv</artifactId>
+        <version>${cia.project.versions.commons.csv}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-dbcp2</artifactId>
+        <version>${cia.project.versions.commons.dbcp2}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-pool2</artifactId>
+        <version>${cia.project.versions.commons.pool2}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-configuration2</artifactId>
+        <version>${cia.project.versions.commons.configuration2}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.santuario</groupId>
+        <artifactId>xmlsec</artifactId>
+        <version>${cia.project.versions.xmlsec}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi</artifactId>
+        <version>${cia.project.versions.poi}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi-ooxml</artifactId>
+        <version>${cia.project.versions.poi}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi-scratchpad</artifactId>
+        <version>${cia.project.versions.poi}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.pdfbox</groupId>
+        <artifactId>pdfbox</artifactId>
+        <version>${cia.project.versions.pdfbox}</version>
       </dependency>
       <dependency>
         <groupId>org.codehaus.jackson</groupId>
