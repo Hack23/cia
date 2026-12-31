@@ -215,7 +215,6 @@
     <dependency>
       <groupId>org.apache.poi</groupId>
       <artifactId>poi</artifactId>
-      <version>${cia.project.versions.poi}</version>
       <exclusions>
         <exclusion>
           <groupId>commons-logging</groupId>
@@ -250,12 +249,10 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-collections4</artifactId>
-      <version>4.6.0</version>
     </dependency>
     <dependency>
       <groupId>org.apache.poi</groupId>
       <artifactId>poi-scratchpad</artifactId>
-      <version>${cia.project.versions.poi}</version>
       <exclusions>
         <exclusion>
           <groupId>org.osgi</groupId>
@@ -274,7 +271,6 @@
     <dependency>
       <groupId>org.apache.poi</groupId>
       <artifactId>poi-ooxml</artifactId>
-      <version>${cia.project.versions.poi}</version>
       <exclusions>
         <exclusion>
           <groupId>commons-logging</groupId>
@@ -341,7 +337,6 @@
     <dependency>
       <groupId>org.apache.santuario</groupId>
       <artifactId>xmlsec</artifactId>
-      <version>3.0.6</version>
       <exclusions>
         <exclusion>
           <groupId>jakarta.xml.bind</groupId>
@@ -362,7 +357,6 @@
     <dependency>
       <groupId>org.apache.pdfbox</groupId>
       <artifactId>pdfbox</artifactId>
-      <version>${cia.project.versions.pdfbox}</version>
       <exclusions>
         <exclusion>
           <groupId>commons-logging</groupId>
@@ -387,7 +381,6 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-compress</artifactId>
-      <version>${cia.project.versions.commons.compress}</version>
     </dependency>
     <dependency>
       <groupId>com.github.virtuald</groupId>
@@ -479,7 +472,6 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-text</artifactId>
-      <version>${cia.project.versions.commons.text}</version>
     </dependency>
     <dependency>
       <groupId>org.htmlunit</groupId>
@@ -565,12 +557,10 @@
     <dependency>
       <groupId>org.apache.httpcomponents</groupId>
       <artifactId>httpcore</artifactId>
-      <version>4.4.16</version>
     </dependency>
     <dependency>
       <groupId>org.apache.httpcomponents</groupId>
       <artifactId>httpmime</artifactId>
-      <version>${cia.project.versions.httpclient}</version>
       <exclusions>
         <exclusion>
           <groupId>commons-codec</groupId>
