@@ -57,9 +57,13 @@ public final class TestInstanceTest extends AbstractUnitTest {
 	}
 	
 	@Test
-	public void checkAllClassesInPackageTest() throws Exception {
-		assertTrue(checkAllClassesInPackage("com.hack23.cia.testfoundation.pojo"));
-		assertTrue(checkAllDtoClassesInPackage("com.hack23.cia.testfoundation.pojo"));
+	public void checkAllClassesInPackageTest() {
+		assertEquals("No classes were validated.",
+				assertThrows(AssertionError.class,
+						() -> checkAllClassesInPackage("com.hack23.cia.testfoundation.pojo")).getMessage());
+		assertEquals("No classes were validated.",
+				assertThrows(AssertionError.class,
+						() -> checkAllDtoClassesInPackage("com.hack23.cia.testfoundation.pojo")).getMessage());
 	}
 
 
