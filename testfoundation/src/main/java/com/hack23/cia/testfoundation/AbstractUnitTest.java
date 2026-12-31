@@ -68,18 +68,23 @@ public abstract class AbstractUnitTest extends AbstractTest {
 	protected static final boolean checkAllClassesInPackage(final String string) {
 		final List<PojoClass> pojoClassesRecursively = PojoClassFactory.getPojoClassesRecursively(string,
 				new FilterTestClasses());
-
-		final Validator validator = ValidatorBuilder.create().with(new SetterMustExistRule(), new GetterMustExistRule())
-				.with(new SetterTester(), new GetterTester()).with(new InvokeToStringTester())
-				.with(new InvokeHashcodeTester()).with(new DummyEqualsTester()).with(new WithTester())
-				.with(new ObjectFactoryTester()).with(new EqualsAndHashCodeMatchRule()).build();
-		validator.validate(pojoClassesRecursively);
-
 		final List<PojoClass> enumClassesRecursively = PojoClassFactory.getPojoClassesRecursively(string,
 				new FilterNonEnumClasses());
+		Affirm.affirmFalse("No classes were validated.",
+				pojoClassesRecursively.isEmpty() && enumClassesRecursively.isEmpty());
 
-		final Validator enumValidator = ValidatorBuilder.create().with(new EnumTester()).build();
-		enumValidator.validate(enumClassesRecursively);
+		if (!pojoClassesRecursively.isEmpty()) {
+			final Validator validator = ValidatorBuilder.create().with(new SetterMustExistRule(), new GetterMustExistRule())
+					.with(new SetterTester(), new GetterTester()).with(new InvokeToStringTester())
+					.with(new InvokeHashcodeTester()).with(new DummyEqualsTester()).with(new WithTester())
+					.with(new ObjectFactoryTester()).with(new EqualsAndHashCodeMatchRule()).build();
+			validator.validate(pojoClassesRecursively);
+		}
+
+		if (!enumClassesRecursively.isEmpty()) {
+			final Validator enumValidator = ValidatorBuilder.create().with(new EnumTester()).build();
+			enumValidator.validate(enumClassesRecursively);
+		}
 
 		return true;
 	}
@@ -94,6 +99,7 @@ public abstract class AbstractUnitTest extends AbstractTest {
 
 		final List<PojoClass> pojoClassesRecursively = PojoClassFactory.getPojoClassesRecursively(string,
 				new FilterTestClasses());
+		Affirm.affirmFalse("No classes were validated.", pojoClassesRecursively.isEmpty());
 
 		final Validator validator = ValidatorBuilder.create().with(new GetterMustExistRule()).with(new GetterTester())
 				.with(new EqualsAndHashCodeMatchRule()).with(new InvokeToStringTester())
