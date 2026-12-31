@@ -348,15 +348,18 @@ Resources:
               Service: ssm.amazonaws.com
             Action:
               - s3:GetBucketAcl
-          - Sid: ArtifactBucketDeliveryDenyHttp
+          - Sid: DenyInsecureTransport
             Effect: Deny
             Principal: '*'
             Action:
-              - s3:GetObject
-            Resource: !Sub '${ArtifactBucket.Arn}/*'
+              - s3:*
+            Resource:
+              - !GetAtt 'ArtifactBucket.Arn'
+              - !Sub '${ArtifactBucket.Arn}/*'
             Condition:
               Bool:
                 aws:SecureTransport: 'false'
+                aws:PrincipalIsAWSService: 'false'
           - Sid: ArtifactBucketDelivery
             Effect: Allow
             Resource: !Sub '${ArtifactBucket.Arn}/*'
@@ -1378,7 +1381,7 @@ Resources:
     Type: AWS::RDS::DBParameterGroup
     Properties:
       Description: Database Parameter Group + pg_stat_statements
-      Family: postgres18
+      Family: postgres19
       Parameters:
         max_prepared_transactions: LEAST({DBInstanceClassMemory/9531392},5000)
         max_parallel_workers_per_gather: '4'
@@ -1463,7 +1466,7 @@ Resources:
           Value: Standard
       DBInstanceClass: !Ref 'DBClass'
       Engine: postgres
-      EngineVersion: '18.3'
+      EngineVersion: '19.0'
       MultiAZ: 'true'
       PubliclyAccessible: 'false'
       BackupRetentionPeriod: '7'
@@ -1553,19 +1556,18 @@ Resources:
                 - '156460612806'
             Action:
               - s3:PutObject
-          - Sid: ELBAccessLogsDenyHttp
+          - Sid: DenyInsecureTransport
             Effect: Deny
             Principal: '*'
             Action:
-              - s3:GetObject
-            Resource: !Join
-              - ''
-              - - 'arn:aws:s3:::'
-                - !Ref 'LogsBucket'
-                - /*
+              - s3:*
+            Resource:
+              - !GetAtt 'LogsBucket.Arn'
+              - !Sub '${LogsBucket.Arn}/*'
             Condition:
               Bool:
                 aws:SecureTransport: 'false'
+                aws:PrincipalIsAWSService: 'false'
   NAT:
     DependsOn: GatewayToInternet
     Type: AWS::EC2::NatGateway
