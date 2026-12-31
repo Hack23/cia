@@ -91,7 +91,7 @@ CIA is the **canonical data backbone** for Hack23's growing portfolio of democra
 
 | Project | Role | Stack | Status |
 |:--------|:-----|:------|:------:|
-| 🕵️ **[Citizen Intelligence Agency (this repo)](https://github.com/Hack23/cia)** | Sweden — full data backbone, 110 DB views, 50 risk rules, JSON export specifications | Java 26 / Spring / Vaadin / PostgreSQL 18 | [![Scorecard](https://api.securityscorecards.dev/projects/github.com/Hack23/cia/badge)](https://scorecard.dev/viewer/?uri=github.com/Hack23/cia) |
+| 🕵️ **[Citizen Intelligence Agency (this repo)](https://github.com/Hack23/cia)** | Sweden — full data backbone, 110 DB views, 50 risk rules, JSON export specifications | Java 27 / Spring / Vaadin / PostgreSQL 18 | [![Scorecard](https://api.securityscorecards.dev/projects/github.com/Hack23/cia/badge)](https://scorecard.dev/viewer/?uri=github.com/Hack23/cia) |
 | 🗳️ **[Riksdagsmonitor](https://github.com/Hack23/riksdagsmonitor)** · [riksdagsmonitor.com](https://riksdagsmonitor.com) | Sweden — public news & dashboards, AI agentic newsroom (14 languages), consumes CIA exports nightly | TypeScript / Vite / Chart.js / D3 / GitHub Actions Agentic Workflows | [![Scorecard](https://api.securityscorecards.dev/projects/github.com/Hack23/riksdagsmonitor/badge)](https://scorecard.dev/viewer/?uri=github.com/Hack23/riksdagsmonitor) |
 | 🏛️ **[EU Parliament Monitor](https://github.com/Hack23/euparliamentmonitor)** · [euparliamentmonitor.com](https://euparliamentmonitor.com) | European Parliament — political intelligence, AI newsroom (14 languages) | TypeScript / Vite / GitHub Actions Agentic Workflows | [![Scorecard](https://api.securityscorecards.dev/projects/github.com/Hack23/euparliamentmonitor/badge)](https://scorecard.dev/viewer/?uri=github.com/Hack23/euparliamentmonitor) |
 | 🤖 **[European Parliament MCP Server](https://github.com/Hack23/European-Parliament-MCP-Server)** | EP Open Data MCP server — 60+ tools, OSINT analytics for AI agents | TypeScript / Model Context Protocol | [![Scorecard](https://api.securityscorecards.dev/projects/github.com/Hack23/European-Parliament-MCP-Server/badge)](https://scorecard.dev/viewer/?uri=github.com/Hack23/European-Parliament-MCP-Server) |
@@ -320,7 +320,7 @@ CIA's intelligence operations (INTOP) and OSINT capabilities are documented and 
 
 - 🔐 **Authentication & authorization** — Spring Security 5.8.16, MFA, role-based access control, login blocking, Passay password policies
 - 🧱 **Network security** — AWS VPC with private subnets, NACLs, NAT Gateway, VPC Flow Logs, AWS WAF (OWASP rule set), VPC Endpoints
-- 🔒 **Cryptography** — TLS 1.3 (HTTPS-only, HSTS), AES-256 encryption at rest (KMS-managed keys), Bouncy Castle 1.84
+- 🔒 **Cryptography** — TLS 1.3 (HTTPS-only, HSTS), AES-256 encryption at rest (KMS-managed keys), Bouncy Castle 1.87
 - 📜 **Audit & integrity** — Javers data auditing, pgaudit, CloudTrail, immutable Git history, GPG-signed commits
 - 🕵️ **Threat detection** — AWS GuardDuty, Security Hub, CloudWatch alarms, CodeQL, OWASP Dependency-Check, ZAP DAST scans
 - 🛡️ **Supply chain security** — SHA-pinned actions, Dependabot, secret scanning, dependency review, SLSA 3 attestations, FOSSA license analysis
@@ -351,7 +351,7 @@ CIA's intelligence operations (INTOP) and OSINT capabilities are documented and 
 | ![JDK-21](https://img.shields.io/badge/JDK-21-brightgreen.svg) | **Source Level (LTS)** | Maven `maven.compiler.source` / `target` = 21 |
 | ![JDK-25](https://img.shields.io/badge/JDK-25-brightgreen.svg) | Compatible (LTS) | Previous production runtime |
 | ![JDK-26](https://img.shields.io/badge/JDK-26-brightgreen.svg) | Compatible | Previous production runtime |
-| ![JDK-27](https://img.shields.io/badge/JDK-27-brightgreen.svg) | **Current Runtime** | Active production runtime |
+| ![JDK-27](https://img.shields.io/badge/JDK-27-brightgreen.svg) | **Current Build Runtime** | Active CI/CD runtime |
 
 </div>
 
@@ -359,9 +359,9 @@ CIA's intelligence operations (INTOP) and OSINT capabilities are documented and 
 
 | Component | Version | Purpose |
 |:----------|:-------:|:--------|
-| **Java JDK** | 27 (Temurin) | Runtime — [Adoptium](https://adoptium.net/) |
+| **Java JDK** | 27 (Temurin) | Current CI build runtime — [Adoptium](https://adoptium.net/) |
 | **Java Source** | 21 | Source compatibility — Maven compiler |
-| **Maven** | 3.10.3+ | Build automation — [Maven](https://maven.apache.org/install.html) |
+| **Maven** | 3.10.3 | Build automation — [Maven](https://maven.apache.org/install.html) |
 | **Node.js** | 24+ | Copilot MCP servers, Playwright testing |
 | **PostgreSQL** | 18 | Database with `pgaudit`, `pgcrypto`, `pg_stat_statements` |
 
@@ -398,21 +398,21 @@ mvn spring-boot:run
 
 | Category | Technologies |
 |:---------|:-------------|
-| **Core Framework** | [Spring Framework 5.x](https://spring.io/projects/spring-framework) |
-| **Security** | [Spring Security 5.8.16](https://spring.io/projects/spring-security) · [Bouncy Castle 1.84](https://www.bouncycastle.org/) · [Passay 2.0.0](https://www.passay.org/) |
-| **Persistence** | [Hibernate](https://hibernate.org/orm/) · [JPA / Jakarta](https://jakarta.ee/specifications/persistence/) · [PostgreSQL 18](https://www.postgresql.org/) · [Liquibase](https://www.liquibase.org/) |
-| **Transactions** | [Narayana](https://narayana.io/) (XA / 2PC) integrated with Spring `JpaTransactionManager` |
-| **Auditing** | [Javers](https://javers.org/) — change tracking & versioning |
-| **Rules Engine** | [Drools](https://www.drools.org/) — 50 behavioral risk rules |
-| **Messaging** | [ActiveMQ Artemis](https://activemq.apache.org/components/artemis/) · [Spring JMS](https://spring.io/projects/spring-framework) |
-| **Web / UI** | [Vaadin 8.14.4](https://vaadin.com/) · Vaadin Sass / Themes · [Jetty 12.1.8 EE8](https://eclipse.dev/jetty/) |
-| **Monitoring** | [JavaMelody](https://github.com/javamelody/javamelody) · [AWS SDK CloudWatch](https://aws.amazon.com/cloudwatch/) |
-| **Testing** | [JUnit](https://junit.org/) · [Mockito](https://site.mockito.org/) · [Spring Test](https://docs.spring.io/spring-framework/docs/current/reference/html/testing.html) · [Selenium WebDriver](https://www.selenium.dev/) · [Playwright](https://playwright.dev/) |
-| **Utilities** | [Apache Commons](https://commons.apache.org/) · [Google Guava](https://guava.dev/) · [SLF4J](http://www.slf4j.org/) · [Logback](https://logback.qos.ch/) · [Jackson](https://github.com/FasterXML/jackson) |
-| **Build** | [Apache Maven 3.10.3+](https://maven.apache.org/) — 49+ modules |
+| **Core Framework** | [Spring Framework 5.3.39.hack23java25](https://spring.io/projects/spring-framework) (Hack23 fork) · Spring Data 2.7.18 |
+| **Security** | [Spring Security 5.8.16](https://spring.io/projects/spring-security) · [Bouncy Castle 1.87](https://www.bouncycastle.org/) · [Passay 2.0.0](https://www.passay.org/) |
+| **Persistence** | [Hibernate 5.6.15.Final](https://hibernate.org/orm/) · JPA 2.1 (`javax.persistence`) · [PostgreSQL 18](https://www.postgresql.org/) · PostgreSQL JDBC 42.7.15 · [Liquibase](https://www.liquibase.org/) |
+| **Transactions** | [Narayana 5.13.1.Final](https://narayana.io/) (XA / 2PC) integrated with Spring `JpaTransactionManager` |
+| **Auditing** | [Javers 7.15.0](https://javers.org/) — change tracking & versioning |
+| **Rules Engine** | [Drools 10.2.0](https://www.drools.org/) — 50 behavioral risk rules |
+| **Messaging** | [ActiveMQ Artemis 2.58.0](https://activemq.apache.org/components/artemis/) · [Spring JMS](https://spring.io/projects/spring-framework) |
+| **Web / UI** | [Vaadin 8.14.4](https://vaadin.com/) · Vaadin Sass / Themes · [Jetty 12.1.16 EE8](https://eclipse.dev/jetty/) (`javax.servlet` 4.0.1) |
+| **Monitoring** | [JavaMelody 1.99.4](https://github.com/javamelody/javamelody) · [AWS SDK 1.12.797 for CloudWatch](https://aws.amazon.com/cloudwatch/) |
+| **Testing** | [JUnit 4.13.2](https://junit.org/junit4/) · [Mockito 5.25.0](https://site.mockito.org/) · [Spring Test](https://docs.spring.io/spring-framework/docs/current/reference/html/testing.html) · [Selenium WebDriver 4.55.0](https://www.selenium.dev/) · [Playwright](https://playwright.dev/) |
+| **Utilities** | [Apache Commons](https://commons.apache.org/) · [Google Guava 33.8.0-jre](https://guava.dev/) · [SLF4J 2.0.20](http://www.slf4j.org/) · [Logback 1.6.10](http://logback.qos.ch/) · [Jackson 2.23.1](https://github.com/FasterXML/jackson) |
+| **Build** | [Apache Maven 3.10.3](https://maven.apache.org/) — 49+ modules |
 | **CI / CD** | [GitHub Actions](https://github.com/Hack23/cia/actions) · [SonarCloud](https://sonarcloud.io/project/overview?id=Hack23_cia) · [CodeQL](https://github.com/Hack23/cia/security/code-scanning) · [OWASP ZAP](https://www.zaproxy.org/) · [Dependabot](https://github.com/Hack23/cia/security/dependabot) · [Step Security Harden-Runner](https://github.com/step-security/harden-runner) |
 
-For the full stack and current versions, see [`techstack.yml`](techstack.yml) and the per-module Maven sites at [hack23.github.io/cia/](https://hack23.github.io/cia/).
+Library versions are managed in [`parent-pom/pom.xml`](parent-pom/pom.xml); the build JDK, Maven, and database versions are specified in the [Copilot setup workflow](.github/workflows/copilot-setup-steps.yml). Per-module Maven sites are published at [hack23.github.io/cia/](https://hack23.github.io/cia/).
 
 ---
 
@@ -599,7 +599,7 @@ CIA uses **GitHub Copilot custom agents and skills** as first-class development 
 | Agent | Specialty |
 |:------|:----------|
 | 📋 **[Task Agent](.github/agents/task-agent.md)** | Product quality, GitHub issue management, ISMS compliance |
-| 🛠️ **[Stack Specialist](.github/agents/stack-specialist.md)** | Java 26 · Spring · Vaadin · Hibernate / JPA · PostgreSQL |
+| 🛠️ **[Stack Specialist](.github/agents/stack-specialist.md)** | Java 27 · Spring · Vaadin · Hibernate / JPA · PostgreSQL |
 | 🎨 **[UI Enhancement Specialist](.github/agents/ui-enhancement-specialist.md)** | Vaadin · WCAG 2.1 AA · data visualization · privacy-by-design UI |
 | 🕵️ **[Intelligence Operative](.github/agents/intelligence-operative.md)** | Political science · OSINT · structured analysis · Swedish politics |
 | 💼 **[Business Development Specialist](.github/agents/business-development-specialist.md)** | Strategic planning · partnerships · sustainable revenue · market expansion |
